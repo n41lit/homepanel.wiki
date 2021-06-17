@@ -10,7 +10,7 @@
 - Showing you the current Date and Time
 
 ## Prerequisites
-- Browser (Tested with Chrome, Chromium, Brave, Safari and Edge)
+- Browser (Tested with Chrome, Chromium, Brave, Firefox, Safari and Edge)
 
 ## Installation
 ### Run-Only/No Installation
@@ -18,10 +18,18 @@
 - Download the latest release under the [release tab](https://github.com/bl44ck/homepanel/releases)
 - Safe index.html in your desired path
 - Open your Browser:
-> _On Chrome/Chromium:
-> _On Brave:
-> _On Safari:
-> _On Edge:
+
+### On Chrome/Chromium:
+
+### On Firefox
+Paste this link in the url-field: "about:preferences#home"
+
+### On Brave:
+
+### On Safari:
+
+### On Edge:
+
 - Restart your browser or open a new tab to confirm the installation, you now should see your newly set homepage.
 
 ### Install on Server (experienced user)
