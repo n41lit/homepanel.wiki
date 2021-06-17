@@ -15,7 +15,7 @@
 ## Installation
 ### Run-Only/No Installation
 > Choose this option for local usage. (Current machine only)
-- Download the latest release under release/stable
+- Download the latest release under the [release tab](https://github.com/bl44ck/homepanel/releases)
 - Safe index.html in your desired path
 - Open your Browser:
 > _On Chrome/Chromium:
@@ -27,7 +27,7 @@
 ### Install on Server (experienced user)
 > Choose this option for synchronized settings over multiple machines and browsers.
 
-Please refer to this page for server installations.
+Please refer to [this page](https://github.com/bl44ck/homepanel/wiki/Server-Installation) for server installations.
 
 ### Portable Installation (beta)
 
@@ -38,7 +38,7 @@ No Setup is required by default, after Installation you already can use "Homepan
 ### Settings
 Pressing the small gear icon in the top right corner will open the settings. Following parameters are configurable and are being saved to your browsers localStorage.
 
-For syncing with multiple browsers/computers please refer to the server installation.
+For syncing with multiple browsers/computers please refer to the [server installation](https://github.com/bl44ck/homepanel/wiki/Server-Installation).
 
 As the settings are only saved locally in your current browser, please remember to backup your files, as explained here.
 
