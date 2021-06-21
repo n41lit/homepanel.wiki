@@ -8,6 +8,8 @@
    - Google
    - Qwant
 - Showing you the current Date and Time
+- Configuring the main and the sub title in the settings.
+- You can show and hide various functions on the page.
 
 ## Prerequisites
 - Browser (Tested with Chrome, Chromium, Brave, Firefox, Safari and Edge)
@@ -54,9 +56,15 @@ Following settings will be visible:
 - "Looks"
    - "Enable Darkmode" - Enables a dark theme for the whole website.
    - "Show Footer" - Displays or disables the footer.
+   - "Show Network Devices" - Show or hide Network Devices.
+   - "Show Bookmarks" - Toggle on or off for displays the Bookmarks.
+   - "Show Title+ - Displays or disable the main title.
+   - "Show Subtitle" - Enable or disable the Subtitle.
+   - "Subtitle" - Here you can edit the subtitle according to your wishes. 
    - "Name" - Will put your name in the greeting-titles, for personalisation.
 - "Location and Time"
    - "12 Hour Clock" - enables 12 hour clock layout
+   - "5000" - Here you can set the ping interval. The default setting is 5000ms.
 - "Search Box"
    - "Enable Search" - Toggle if the search bar should be displayed.
    - "Select Search Provider" - Select your desired search provider.
