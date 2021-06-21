@@ -19,6 +19,7 @@
 > Choose this option for local usage. (Current machine only).
 - Download the latest release under the [release tab](https://github.com/bl44ck/homepanel/releases).
 - Safe index.html in your desired path.
+- It only works with the browser that they have set and only there do the settings remain saved.
 
 
 ### On Chrome:
