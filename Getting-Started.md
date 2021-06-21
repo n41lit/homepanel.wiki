@@ -21,18 +21,36 @@
 - Safe index.html in your desired path
 - Open your Browser:
 
+
 ### On Chrome/Chromium:
+1. Open the file with right click.
+2. Select "properties".
+3. At the top of "open with" click on "change".
+4. Select "Google Chrome"
+5. Click on "OK" to confirm your settings.
+6. All done, click on the index.html to open the HOMEPANEL.
+
 
 ### On Firefox
 Paste this link in the url-field: "about:preferences#home"
 
+
 ### On Brave:
+1. Open the file with right click.
+2. Select "properties".
+3. At the top of "open with" click on "change".
+4. Select "Brave"
+5. Click on "OK" to confirm your settings.
+6. All done, click on the index.html to open the HOMEPANEL.
+
 
 ### On Safari:
+
 
 ### On Edge:
 
 - Restart your browser or open a new tab to confirm the installation, you now should see your newly set homepage.
+
 
 ### Install on Server (experienced user)
 > Choose this option for synchronized settings over multiple machines and browsers.
