@@ -68,6 +68,32 @@ Following settings will be visible:
 - "Search Box"
    - "Enable Search" - Toggle if the search bar should be displayed.
    - "Select Search Provider" - Select your desired search provider.
+   - "Save" - Use this button to save your inputs.
+
+### Edit Network Devices
+Pressing the small pen icon below the Network Devices on the page. Following parameters are configurable and are being saved to your browsers localStorage.
+
+Following settings will be visible:
+- "Looks"
+   - "Number of Devices" - Select the number of devices to be displayed and pinged.
+   - "Name Network Device 1" - Enter the name of the first device to be displayed.
+   - "Image URL Device 1" - Enter the html address of the "favicon" image from your first device.
+   - "Link to URL Device 1" - Enter the enter the html address of the first device.
+   -  Repeat this process for the next Network Devices (maximum 8 Devices).
+   - "Save" - Use this button to save your inputs.
+
+### Edit Bookmarks
+Pressing the small pen icon below the Bookmarks on the page. Following parameters are configurable and are being saved to your browsers localStorage.
+
+Following settings will be visible:
+- "Looks"
+   - "Name of Bookmark Bar 1" - Enter the category name of the first Bookmark
+   - "Name/URL 1 - Name" - Enter the name of the first Bookmark to be displayed.
+   - "Name/URL 1 - URL" - Enter the html address of your first Bookmark.
+   -  Repeat this process for the next Bookmarks (maximum 4 Bookmarks).
+   -  repeat the whole process for the next categories (maximum 4 categories).
+   - "Save" - Use this button to save your inputs.
+
 
 ## Licence
 This program is licenced under the MIT Licence.
