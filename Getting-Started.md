@@ -112,4 +112,6 @@ Following settings will be visible:
 
 
 ## Licence
-This program is licenced under the MIT Licence.
+This program is licenced under the MIT (License)
+
+***
