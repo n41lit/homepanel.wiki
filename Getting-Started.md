@@ -80,7 +80,7 @@ Following settings will be visible:
    - "Name" - Will put your name in the greeting-titles, for personalisation.
 - "Location and Time"
    - "12 Hour Clock" - enables 12 hour clock layout
-   - "5000" - Here you can set the ping interval. The default setting is 5000ms.
+   - "2000" - Here you can set the ping interval. The default setting is 2000ms.
 - "Search Box"
    - "Enable Search" - Toggle if the search bar should be displayed.
    - "Select Search Provider" - Select your desired search provider.
