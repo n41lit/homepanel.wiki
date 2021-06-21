@@ -8,8 +8,8 @@
    - Google
    - Qwant
 - Showing you the current Date and Time
-- Configuring the main and the sub title in the settings.
-- You can show and hide various functions on the page.
+- Allowing you to configure the main and the sub title in the settings.
+- It can show or hide them various functions by a simple click in the settings.
 
 ## Prerequisites
 - Browser (Tested with Google Chrome, Brave and Microsoft Edge)
