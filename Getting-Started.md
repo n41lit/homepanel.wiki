@@ -22,7 +22,7 @@
 - It only works with the browser that they have set and only there do the settings remain saved.
 
 
-### On Chrome:
+### On Google Chrome:
 1. Open the file with right click.
 2. Select "properties".
 3. At the top of "open with" click on "change".
@@ -40,7 +40,7 @@
 6. All done, click on the index.html to open the HOMEPANEL.
 
 
-### On Edge:
+### On Microsoft Edge:
 1. Open the file with right click.
 2. Select "properties".
 3. At the top of "open with" click on "change".
