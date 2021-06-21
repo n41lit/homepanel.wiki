@@ -1,8 +1,8 @@
 # Homepanel
 
 ## What Homepanel does
-- Showing your configured network devices and pings them, too
-- Allowing you to set bookmarks, which are shown on page
+- Showing your configured network devices and pings them, too.
+- Allowing you to set bookmarks, which are shown on page.
 - Search the web with the provided web search providers, these include:
    - DuckDuckGo
    - Google
@@ -12,27 +12,22 @@
 - You can show and hide various functions on the page.
 
 ## Prerequisites
-- Browser (Tested with Chrome, Chromium, Brave, Firefox, Safari and Edge)
+- Browser (Tested with Google Chrome, Brave and Microsoft Edge)
 
 ## Installation
 ### Run-Only/No Installation
-> Choose this option for local usage. (Current machine only)
-- Download the latest release under the [release tab](https://github.com/bl44ck/homepanel/releases)
-- Safe index.html in your desired path
-- Open your Browser:
+> Choose this option for local usage. (Current machine only).
+- Download the latest release under the [release tab](https://github.com/bl44ck/homepanel/releases).
+- Safe index.html in your desired path.
 
 
-### On Chrome/Chromium:
+### On Chrome:
 1. Open the file with right click.
 2. Select "properties".
 3. At the top of "open with" click on "change".
 4. Select "Google Chrome"
 5. Click on "OK" to confirm your settings.
 6. All done, click on the index.html to open the HOMEPANEL.
-
-
-### On Firefox
-Paste this link in the url-field: "about:preferences#home"
 
 
 ### On Brave:
@@ -44,12 +39,14 @@ Paste this link in the url-field: "about:preferences#home"
 6. All done, click on the index.html to open the HOMEPANEL.
 
 
-### On Safari:
-
-
 ### On Edge:
+1. Open the file with right click.
+2. Select "properties".
+3. At the top of "open with" click on "change".
+4. Select "Microsoft Edge"
+5. Click on "OK" to confirm your settings.
+6. All done, click on the index.html to open the HOMEPANEL.
 
-- Restart your browser or open a new tab to confirm the installation, you now should see your newly set homepage.
 
 
 ### Install on Server (experienced user)
