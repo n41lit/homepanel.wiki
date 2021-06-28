@@ -32,6 +32,9 @@
 
 
 
+
+
+### Set as default start window
 ### On Google Chrome:
 1. Open the settings in your browser.
 2. Click on "get started" on the left side of the page.
