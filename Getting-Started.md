@@ -23,10 +23,10 @@
 
 
 ### How to open the index.html file with your favourite browser:
-1. Open the file with right click.
+1. Open the index.html file with right click.
 2. Select "properties".
 3. At the top of "open with" click on "change".
-4. Select "Google Chrome"
+4. Select your favourite browser.
 5. Click on "OK" to confirm your settings.
 6. All done, click on the index.html to open the HOMEPANEL.
 
