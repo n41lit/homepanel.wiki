@@ -22,7 +22,7 @@
 - It only works with the browser that they have set and only there do the settings remain saved.
 
 
-### On Google Chrome:
+### How to open the index.html file with your favourite browser:
 1. Open the file with right click.
 2. Select "properties".
 3. At the top of "open with" click on "change".
@@ -31,22 +31,41 @@
 6. All done, click on the index.html to open the HOMEPANEL.
 
 
+
+### On Google Chrome:
+1. Open the settings in your browser.
+2. Click on "get started" on the left side of the page.
+3. Select "open specific page or pages" from the 3 items.
+4. Click on "add new page".
+5. Open the index.html file.
+6. Copy the URL address in the browser.
+7. Now add the URL address in the field under "add new address".
+8. Save the input.
+9. Now everything is done and the page is always displayed when the browser is restarted.
+
 ### On Brave:
-1. Open the file with right click.
-2. Select "properties".
-3. At the top of "open with" click on "change".
-4. Select "Brave"
-5. Click on "OK" to confirm your settings.
-6. All done, click on the index.html to open the HOMEPANEL.
+1. Open the settings in your browser.
+2. Click on "get started" on the left side of the page.
+3. Select "open specific page or pages" from the 3 items.
+4. Click on "add new page".
+5. Open the index.html file.
+6. Copy the URL address in the browser.
+7. Now add the URL address in the field under "add new address".
+8. Save the input.
+9. Now everything is done and the page is always displayed when the browser is restarted.
+
 
 
 ### On Microsoft Edge:
-1. Open the file with right click.
-2. Select "properties".
-3. At the top of "open with" click on "change".
-4. Select "Microsoft Edge"
-5. Click on "OK" to confirm your settings.
-6. All done, click on the index.html to open the HOMEPANEL.
+1. Open the settings in your browser.
+2. Click on "On start-up" on the left side of the page.
+3. Select "open specific page or pages" from the 3 items.
+4. Click on "add new page".
+5. Open the index.html file.
+6. Copy the URL address in the browser.
+7. Now add the URL address in the field under "add new address".
+8. Save the input.
+9. Now everything is done and the page is always displayed when the browser is restarted.
 
 
 
