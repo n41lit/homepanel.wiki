@@ -14,6 +14,6 @@ _Please open a issue here_
 
 **I want to contribute how?**
 
-_Add your pull request here_# ### 
+_Add your pull request here_
 
 
