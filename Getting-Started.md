@@ -55,8 +55,6 @@
 
 Please refer to [this page](https://github.com/bl44ck/homepanel/wiki/Server-Installation) for server installations.
 
-### Portable Installation (beta)
-
 
 ## Setup
 No Setup is required by default, after Installation you already can use "Homepanel" as you wish. Described under this section is the setup regarding adding Network Devices and Bookmarks to your list, as well as a quick explanation of the settings and GUI Elements:
