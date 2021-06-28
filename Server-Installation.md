@@ -1,14 +1,12 @@
 # Install Homepanel on Server
 ## Requirements
-- HTTP-Webserver with JS Support
+- HTTP-Webserver
 - (Optional) Configurable DNS-Server
 - (Optional) [VS Code](https://github.com/Microsoft/vscode) for configuration
 
-### Install on XXX
-- Steps
-- Steps
+### Install
 
-We strongly recommend using this open-source web-server as "Homepanel" is currently only tested on this configuration. Other configurations may work, but are explicitly nor tested neither supported.
+> Server version in beta. We will update the documentation, as soon as the version is no longer in beta.
 
 ## DNS-Server
 Configuring a DNS-Entry in your DNS-Server will make your life easier, as it will make your website accessible through a simple link. Please refer to the DNS-Server manual for setting such an entry.
