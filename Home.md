@@ -1,7 +1,7 @@
 # Welcome to the homepanel wiki!
 [Get Started with "Homepanel"](https://github.com/bl44ck/homepanel/wiki/Getting-Started)
 
-### For advanced users: # (BETA)
+### For advanced users: (BETA)
 
 [Server Installation](https://github.com/bl44ck/homepanel/wiki/Server-Installation)
 
