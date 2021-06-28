@@ -75,7 +75,7 @@ Following settings will be visible:
    - "Show Title+ - Displays or disable the main title.
    - "Show Subtitle" - Enable or disable the Subtitle.
    - "Subtitle" - Here you can edit the subtitle according to your wishes. 
-   - "Name" - Will put your name in the greeting-titles, for personalisation.
+   - "Name" - Will put your name in the greeting-titles, for personalization.
 - "Location and Time"
    - "12 Hour Clock" - enables 12 hour clock layout
    - "2000" - Here you can set the ping interval. The default setting is 2000ms.
@@ -88,7 +88,6 @@ Following settings will be visible:
 Pressing the small pen icon below the Network Devices on the page. Following parameters are configurable and are being saved to your browsers localStorage.
 
 Following settings will be visible:
-- "Looks"
    - "Number of Devices" - Select the number of devices to be displayed and pinged.
    - "Name Network Device 1" - Enter the name of the first device to be displayed.
    - "Image URL Device 1" - Enter the html address of the "favicon" image from your first device.
@@ -100,7 +99,6 @@ Following settings will be visible:
 Pressing the small pen icon below the Bookmarks on the page. Following parameters are configurable and are being saved to your browsers localStorage.
 
 Following settings will be visible:
-- "Looks"
    - "Name of Bookmark Bar 1" - Enter the category name of the first Bookmark
    - "Name/URL 1 - Name" - Enter the name of the first Bookmark to be displayed.
    - "Name/URL 1 - URL" - Enter the html address of your first Bookmark.
